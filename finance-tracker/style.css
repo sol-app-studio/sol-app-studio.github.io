@@ -43,6 +43,8 @@ h1 { font-size: 1.8rem; font-weight: 800; margin-bottom: 8px; }
 header.hero h1 { font-size: 2rem; }
 .tagline { color: var(--sub); max-width: 520px; margin: 0 auto; }
 .updated { color: var(--sub); font-size: 0.85rem; margin-top: 6px; }
+a.badge { text-decoration: none; }
+a.badge:hover { opacity: .85; }
 .badge {
     display: inline-block; background: var(--badge-bg); color: var(--badge-text);
     font-size: 0.85rem; font-weight: 700; padding: 8px 16px; border-radius: 100px; margin-top: 20px;
