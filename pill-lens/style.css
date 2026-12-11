@@ -56,7 +56,7 @@ h2::before { content: ""; width: 4px; height: 18px; background: var(--accent); b
 h3 { font-size: 1rem; font-weight: 700; margin-bottom: 4px; }
 .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 18px 20px; }
 .card + .card { margin-top: 12px; }
-.card p + p { margin-top: 10px; }
+.card p + p, .card p + ul, .card ul + p { margin-top: 10px; }
 .features { display: grid; gap: 12px; }
 .feature p, .faq p { color: var(--sub); font-size: 0.93rem; }
 ul { padding-left: 1.2em; }
