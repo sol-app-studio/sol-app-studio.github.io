@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>共有アカウントの削除 / Delete your account — Log Calendar（Android）</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div class="nav"><a href="index.html">← Log Calendar</a><button type="button" class="lang-toggle" id="lang-toggle">English</button></div>
+
+            <header>
+                <h1><span data-lang="ja">共有アカウントの削除</span><span data-lang="en">Delete your sharing account</span></h1>
+                <p class="updated"><span data-lang="ja">Log カレンダー（Android 版）・最終更新日: 2026年12月24日</span><span data-lang="en">Log Calendar for Android · Last updated: December 24, 2026</span></p>
+            </header>
+            <section>
+                <h2><span data-lang="ja">アプリから削除する</span><span data-lang="en">In the App</span></h2>
+                <div class="card" data-lang="ja">
+                    <p>「Log カレンダー」（sol-app-studio）で共有のために作ったアカウントは、アプリからすぐに削除できます。</p>
+                
+                    <ol style="padding-left: 1.4em">
+                        <li>「設定」→「共有設定」を開く</li>
+                        <li>「アカウントを削除」を押し、確認の画面で削除する</li>
+                    </ol>
+                </div>
+                <div class="card" data-lang="en">
+                    <p>You can delete the account you made for sharing in Log Calendar (sol-app-studio) in the App, at once.</p>
+                
+                    <ol style="padding-left: 1.4em">
+                        <li>Open Settings → Sharing.</li>
+                        <li>Tap Delete account and confirm.</li>
+                    </ol>
+                </div>
+            </section>
+            <section>
+                <h2><span data-lang="ja">アプリを使わずに頼む</span><span data-lang="en">Without the App</span></h2>
+                <div class="card" data-lang="ja">
+                    <p>アプリを削除したあとなどは、サインインに使ったメールアドレスから <a href="mailto:n.dev.22c@gmail.com">n.dev.22c@gmail.com</a> へ、件名を「Log カレンダー アカウントの削除」としてお送りください。ご本人の確認のうえ、30 日以内に削除してお知らせします。Apple でメールを非公開にしていた場合は、そのこともお書きください。</p>
+                </div>
+                <div class="card" data-lang="en">
+                    <p>If you no longer have the App, write to <a href="mailto:n.dev.22c@gmail.com">n.dev.22c@gmail.com</a> from the email address you signed in with, with the subject “Log Calendar account deletion”. Once we have confirmed that the account is yours, we delete it within 30 days and tell you. If you hid your email with Apple, please say so.</p>
+                </div>
+            </section>
+            <section>
+                <h2><span data-lang="ja">削除されるもの・残るもの</span><span data-lang="en">What is deleted and what stays</span></h2>
+                <div class="card" data-lang="ja">
+                    <ul>
+                        <li><strong>削除されるもの</strong> — アカウント（ユーザー ID・表示名・メールアドレス）、つながるためのコードとつながり、共有した予定と時間割。相手から共有されたものからは外れます。</li>
+                        <li><strong>残るもの</strong> — 端末の中の予定・ノート・記録、端末のカレンダー、Google ToDo リスト、Google Play の購入。</li>
+                    </ul>
+                    <p>定期購入は解約されません。Google Play アプリから解約してください。</p>
+                </div>
+                <div class="card" data-lang="en">
+                    <ul>
+                        <li><strong>Deleted</strong>: the account (user ID, display name and email address), your code and connections, and the events and timetables you shared. You are taken off what others shared with you.</li>
+                        <li><strong>Kept</strong>: the events, notes and logs on your phone, the phone’s calendars, Google Tasks, and purchases on Google Play.</li>
+                    </ul>
+                
+                    <p>Deleting the account does not cancel a subscription; cancel it in the Google Play app.</p>
+                </div>
+            </section>
+
+            <div class="links">
+                <a href="index.html"><span data-lang="ja">サポート</span><span data-lang="en">Support</span></a>
+                <a href="privacy-policy.html"><span data-lang="ja">プライバシーポリシー</span><span data-lang="en">Privacy Policy</span></a>
+                <a href="terms.html"><span data-lang="ja">利用規約</span><span data-lang="en">Terms of Use</span></a>
+                <a href="tokushoho.html"><span data-lang="ja">特定商取引法に基づく表記</span><span data-lang="en">Legal notice (Japan)</span></a>
+            </div>
+
+            <footer>© 2026 sol-app-studio</footer>
+        </div>
+        <script>
+            (function () {
+                var root = document.documentElement, button = document.getElementById('lang-toggle');
+                function show(lang) {
+                    root.lang = lang;
+                    button.textContent = lang === 'ja' ? 'English' : '日本語';
+                }
+                var saved = null;
+                try { saved = localStorage.getItem('log-calendar-lang'); } catch (e) {}
+                show(saved === 'ja' || saved === 'en' ? saved : /^ja/i.test(navigator.language || '') ? 'ja' : 'en');
+                button.addEventListener('click', function () {
+                    var next = root.lang === 'ja' ? 'en' : 'ja';
+                    show(next);
+                    try { localStorage.setItem('log-calendar-lang', next); } catch (e) {}
+                });
+            })();
+        </script>
+    </body>
+</html>

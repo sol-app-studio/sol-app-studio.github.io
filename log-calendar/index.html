@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="ja">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Log カレンダー / Log Calendar（Android）</title>
+        <meta name="description" content="予定・リマインダー・ノート・毎日の記録をひとつにまとめた Android のカレンダー / A calendar for Android with reminders, notes and daily logs" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <div class="nav"><a href="../">← sol-app-studio</a><button type="button" class="lang-toggle" id="lang-toggle">English</button></div>
+
+            <header class="hero">
+                <img src="icon_log_calendar.png" alt="" class="icon" />
+                <h1><span data-lang="ja">Log カレンダー</span><span data-lang="en">Log Calendar</span></h1>
+                <p class="tagline"><span data-lang="ja">予定・リマインダー・ノート・毎日の記録を、ひとつのカレンダーに。</span><span data-lang="en">Events, reminders, notes and daily logs in one calendar.</span></p>
+                <div class="badge"><span data-lang="ja">Android 版 — Google Play で公開準備中</span><span data-lang="en">For Android — coming to Google Play</span></div>
+            </header>
+
+            <section>
+                <h2><span data-lang="ja">できること</span><span data-lang="en">What it does</span></h2>
+                <div class="features">
+                    <div class="card feature">
+                        <h3><span data-lang="ja">カレンダー</span><span data-lang="en">Calendar</span></h3>
+                        <p><span data-lang="ja">端末のカレンダー（Google カレンダーなど）の予定を、月・週・年・時間割で表示し、そのまま追加・編集できます。週の表示では、予定をドラッグして移せます。</span><span data-lang="en">Shows the calendars on your phone, Google Calendar included, by month, week, year or timetable, and lets you add and edit events. In the week view, drag an event to move it.</span></p>
+                    </div>
+                    <div class="card feature">
+                        <h3><span data-lang="ja">かんたん入力</span><span data-lang="en">Quick entry</span></h3>
+                        <p><span data-lang="ja">「明日19時 歯医者」のような 1 行や、予約メールの文章、スクリーンショットから予定を作れます。文字は端末の中で読み取ります。</span><span data-lang="en">Make an event from one line such as “Dentist tomorrow 7pm”, from a booking email, or from a screenshot. The text is read on your phone.</span></p>
+                    </div>
+                    <div class="card feature">
+                        <h3><span data-lang="ja">リマインダー</span><span data-lang="en">Reminders</span></h3>
+                        <p><span data-lang="ja">アプリの中だけでも、Google ToDo リストとつないでも使えます。</span><span data-lang="en">Keep them in the app, or connect Google Tasks.</span></p>
+                    </div>
+                    <div class="card feature">
+                        <h3><span data-lang="ja">ノートとデータベース</span><span data-lang="en">Notes and databases</span></h3>
+                        <p><span data-lang="ja">文字と手書きのノート、1 日ごとのページ、自分で列を決められる表。期限や状態を付けたページは、タスクとしてまとめて見られます。</span><span data-lang="en">Typed and handwritten notes, a page for each day, and tables with columns of your own. Pages with a due date or a status are gathered as tasks.</span></p>
+                    </div>
+                    <div class="card feature">
+                        <h3><span data-lang="ja">毎日の記録</span><span data-lang="en">Daily logs</span></h3>
+                        <p><span data-lang="ja">日記・体重・血圧・筋トレ・試験・記念日を記録し、統計で振り返れます。</span><span data-lang="en">Journal, weight, blood pressure, workouts, exams and anniversaries, with statistics to look back on.</span></p>
+                    </div>
+                    <div class="card feature">
+                        <h3><span data-lang="ja">ウィジェットと壁紙</span><span data-lang="en">Widgets and wallpaper</span></h3>
+                        <p><span data-lang="ja">月・週・予定・時間割・カウントダウンなど 15 種類のウィジェット。カレンダーを重ねたロック画面の壁紙も作れます。</span><span data-lang="en">Fifteen widgets, from month and week to timetable and countdown, and a lock screen wallpaper with your calendar on it.</span></p>
+                    </div>
+                    <div class="card feature">
+                        <h3><span data-lang="ja">祝日と沖縄の旧暦</span><span data-lang="en">Japanese holidays and the Okinawan lunar calendar</span></h3>
+                        <p><span data-lang="ja">日本の祝日をアプリで計算して表示します。沖縄の旧暦と行事は、設定でオンにできます。</span><span data-lang="en">Japanese public holidays are worked out in the app. The Okinawan lunar calendar and its observances can be turned on in Settings.</span></p>
+                    </div>
+                    <div class="card feature">
+                        <h3><span data-lang="ja">共有</span><span data-lang="en">Sharing</span></h3>
+                        <p><span data-lang="ja">選んだ相手と、予定や時間割を共有できます。iPhone 版を使っている人とも共有できます（共有を始めるにはプレミアムが必要です）。</span><span data-lang="en">Share events and timetables with people you choose, including those using the iPhone app. Starting to share requires Premium.</span></p>
+                    </div>
+                </div>
+            </section>
+            <section>
+                <h2><span data-lang="ja">価格</span><span data-lang="en">Price</span></h2>
+                <div class="card" data-lang="ja">
+                    <p><strong>無料で使えます。</strong>無料版では、画面の下にバナー広告が表示されます。</p>
+                
+                    <table class="legal" style="margin-top: 12px">
+                        <tr><th>プレミアム（月額プラン）</th><td>1 か月ごとに自動で更新される定期購入</td></tr>
+                        <tr><th>プレミアム（買い切り）</th><td>同じ内容をずっと。更新はありません</td></tr>
+                    </table>
+                
+                    <p>プレミアムでは、次のことができるようになります。</p>
+                
+                    <ul>
+                        <li>広告が表示されない</li>
+                        <li>12 種類のプレミアムデザイン（手帳・カード・ノート × 4 色）と、ウィジェットのデザインの変更</li>
+                        <li>予定や時間割を、相手を選んで共有</li>
+                        <li>カレンダーに天気を表示</li>
+                        <li>振り返りカードと、カレンダーに貼るすべてのシール</li>
+                        <li>過去の月・年の振り返りと詳しい統計</li>
+                        <li>予定からノートを作る、データベースの日付の通知、ウィジェットとカウントダウンへの表示</li>
+                        <li>大きいウィジェットで月を切り替え</li>
+                    </ul>
+                <p class="note">価格は、アプリ内の購入画面または Google Play でご確認ください。</p></div>
+                <div class="card" data-lang="en">
+                    <p><strong>Free to use.</strong> The free version shows a banner ad at the bottom of the screen.</p>
+                
+                    <table class="legal" style="margin-top: 12px">
+                        <tr><th>Premium, monthly</th><td>A subscription that renews every month</td></tr>
+                        <tr><th>Premium, lifetime</th><td>The same features with a single payment and no renewal</td></tr>
+                    </table>
+                
+                    <p>Premium adds:</p>
+                
+                    <ul>
+                        <li>No ads</li>
+                        <li>12 Premium designs (Planner, Cards and Notebook, each in four colors) and your own widget design</li>
+                        <li>Share events and timetables with people you choose</li>
+                        <li>The weather on the calendar</li>
+                        <li>The Recap Card, and every sticker for the calendar</li>
+                        <li>Past months and years, and detailed statistics</li>
+                        <li>Notes made from events, alerts for database dates, and those dates on widgets and countdowns</li>
+                        <li>Turn the months in the large widgets</li>
+                    </ul>
+                <p class="note">Prices are shown on the purchase screen in the app and on Google Play.</p></div>
+            </section>
+            <section>
+                <h2><span data-lang="ja">動作環境</span><span data-lang="en">Requirements</span></h2>
+                <div class="card" data-lang="ja">
+                    <ul>
+                        <li>Android 8.0 以降のスマートフォン・タブレット</li>
+                        <li>端末のカレンダーを表示するには、カレンダーへのアクセスの許可が必要です</li>
+                        <li>通知を受け取るには、通知の許可が必要です（Android 13 以降）</li>
+                        <li>天気・共有・Google ToDo リストには、インターネットへの接続が必要です</li>
+                    </ul>
+                </div>
+                <div class="card" data-lang="en">
+                    <ul>
+                        <li>A phone or tablet with Android 8.0 or later</li>
+                        <li>Permission to use the calendar, to show the calendars on your phone</li>
+                        <li>Permission to send notifications (Android 13 or later), to be reminded</li>
+                        <li>An internet connection for the weather, sharing and Google Tasks</li>
+                    </ul>
+                </div>
+            </section>
+            <section id="support">
+                <h2><span data-lang="ja">サポート・お問い合わせ</span><span data-lang="en">Support</span></h2>
+                <div class="card" data-lang="ja">
+                    <p>うまく動かないときや、ご要望があるときは <a href="mailto:n.dev.22c@gmail.com">n.dev.22c@gmail.com</a> までメールをお送りください。</p>
+                    <p>以下を書き添えていただけると、原因の特定が早くなります。</p>
+                
+                    <ul>
+                        <li>端末の機種と Android のバージョン（例: Pixel 9 / Android 16）</li>
+                        <li>アプリのバージョン（「設定」に表示されます）</li>
+                        <li>行った操作、期待した結果、実際に起きたこと</li>
+                    </ul>
+                </div>
+                <div class="card" data-lang="en">
+                    <p>If something does not work, or you have a request, write to <a href="mailto:n.dev.22c@gmail.com">n.dev.22c@gmail.com</a>.</p>
+                    <p>It helps to know:</p>
+                
+                    <ul>
+                        <li>your device and Android version (for example, Pixel 9 / Android 16)</li>
+                        <li>the version of the app, shown in Settings</li>
+                        <li>what you did, what you expected, and what happened</li>
+                    </ul>
+                </div>
+            </section>
+            <section id="faq">
+                <h2><span data-lang="ja">よくある質問</span><span data-lang="en">Questions</span></h2>
+                <div class="card faq">
+                    <h3><span data-lang="ja">データはどこに保存されますか？</span><span data-lang="en">Where is my data kept?</span></h3>
+                    <p><span data-lang="ja">端末の中に保存されます。端末のカレンダーに作った予定はそのカレンダー（Google カレンダーなど）に、Google ToDo リストとつないだリマインダーは Google に保存されます。当方が受け取るのは、共有を選んだ予定・時間割と、共有のためのアカウントの情報だけです。</span><span data-lang="en">On your phone. Events you make in one of the phone’s calendars are kept by that calendar, such as Google Calendar, and reminders in a connected Google Tasks list are kept by Google. We hold only the events and timetables you choose to share and the account used for sharing.</span></p>
+                </div>
+                <div class="card faq">
+                    <h3><span data-lang="ja">iPhone 版とデータを同期できますか？</span><span data-lang="en">Does it sync with the iPhone app?</span></h3>
+                    <p><span data-lang="ja">ノートや記録は同期しません。Google カレンダーの予定は、両方の端末に同じ Google アカウントがあれば、どちらでも見られます。プレミアムの購入は、App Store と Google Play で別々です。</span><span data-lang="en">Notes and logs do not sync. Google Calendar events show on both when both have the same Google account. Premium is bought separately on the App Store and on Google Play.</span></p>
+                </div>
+                <div class="card faq">
+                    <h3><span data-lang="ja">通知が届きません</span><span data-lang="en">I do not get notifications</span></h3>
+                    <p><span data-lang="ja">アプリの「設定」の通知と、端末の「設定」→「アプリ」→「Log Calendar」→「通知」をご確認ください。時刻どおりに届かないときは、同じ画面の「アラームとリマインダー」を許可してください。</span><span data-lang="en">Check the notification settings in the app, and Settings → Apps → Log Calendar → Notifications on your phone. If they come late, also allow “Alarms &amp; reminders” there.</span></p>
+                </div>
+                <div class="card faq">
+                    <h3><span data-lang="ja">天気が出ません</span><span data-lang="en">The weather does not show</span></h3>
+                    <p><span data-lang="ja">天気はプレミアムの機能です。「設定」→「表示形式」で天気をオンにし、おおよその位置情報を許可してください。天気のデータは <a href="https://www.met.no/en">MET Norway</a> のもの（<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>）です。</span><span data-lang="en">The weather is part of Premium. Turn it on under Settings → Display and allow the approximate location. Weather data comes from <a href="https://www.met.no/en">MET Norway</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</span></p>
+                </div>
+                <div class="card faq">
+                    <h3><span data-lang="ja">機種を変えたら、購入はどうなりますか？</span><span data-lang="en">What happens to my purchase on a new phone?</span></h3>
+                    <p><span data-lang="ja">購入は Google アカウントに紐づきます。新しい端末で同じ Google アカウントを使い、「購入を復元する」を押すと、プレミアムに戻ります。</span><span data-lang="en">It belongs to your Google account. Use the same account on the new phone and tap Restore Purchases.</span></p>
+                </div>
+                <div class="card faq">
+                    <h3><span data-lang="ja">定期購入を解約するには？</span><span data-lang="en">How do I cancel the subscription?</span></h3>
+                    <p><span data-lang="ja">Google Play アプリの「お支払いと定期購入」→「定期購入」から、いつでも解約できます。アプリを削除しただけでは解約になりません。</span><span data-lang="en">In the Google Play app, open Payments &amp; subscriptions → Subscriptions. Removing the app does not cancel it.</span></p>
+                </div>
+            </section>
+
+            <div class="links">
+                <a href="privacy-policy.html"><span data-lang="ja">プライバシーポリシー</span><span data-lang="en">Privacy Policy</span></a>
+                <a href="terms.html"><span data-lang="ja">利用規約</span><span data-lang="en">Terms of Use</span></a>
+                <a href="delete-account.html"><span data-lang="ja">共有アカウントの削除</span><span data-lang="en">Delete your sharing account</span></a>
+                <a href="tokushoho.html"><span data-lang="ja">特定商取引法に基づく表記</span><span data-lang="en">Legal notice (Japan)</span></a>
+            </div>
+
+            <footer>© 2026 sol-app-studio</footer>
+        </div>
+        <script>
+            (function () {
+                var root = document.documentElement, button = document.getElementById('lang-toggle');
+                function show(lang) {
+                    root.lang = lang;
+                    button.textContent = lang === 'ja' ? 'English' : '日本語';
+                }
+                var saved = null;
+                try { saved = localStorage.getItem('log-calendar-lang'); } catch (e) {}
+                show(saved === 'ja' || saved === 'en' ? saved : /^ja/i.test(navigator.language || '') ? 'ja' : 'en');
+                button.addEventListener('click', function () {
+                    var next = root.lang === 'ja' ? 'en' : 'ja';
+                    show(next);
+                    try { localStorage.setItem('log-calendar-lang', next); } catch (e) {}
+                });
+            })();
+        </script>
+    </body>
+</html>
