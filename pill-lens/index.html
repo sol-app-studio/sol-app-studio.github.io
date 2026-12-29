@@ -4,7 +4,7 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <title>Pill Lens — 調剤鑑査と錠数カウント（Android）</title>
-        <meta name="description" content="写真1枚で錠剤を数え、見た目が違う錠剤に丸を付ける調剤鑑査アプリ「Pill Lens」Android 版の紹介とサポート。 / Pill Lens for Android: count pills and check a dispensed tray from one photo." />
+        <meta name="description" content="写真1枚で錠剤を数え、処方の数量と照らし合わせる調剤鑑査アプリ「Pill Lens」Android 版の紹介とサポート。 / Pill Lens for Android: count pills and check a dispensed tray from one photo." />
         <link rel="stylesheet" href="style.css" />
     </head>
     <body>
@@ -15,7 +15,7 @@
                 <img src="icon_pill_lens.png" alt="Pill Lens" class="icon" />
                 <h1>Pill Lens</h1>
                 <p class="tagline">
-                    トレーを1枚撮るだけで、数を確かめ、違う錠剤・割れた錠剤に丸を付ける。<br />
+                    トレーを1枚撮るだけで、錠数を数えて、処方の数量と照らし合わせる。<br />
                     薬剤師をはじめとした医療従事者のための鑑査アプリです。
                 </p>
                 <a class="badge" href="https://play.google.com/store/apps/details?id=com.noa.pilllens" target="_blank" rel="noopener">Android 版 — Google Play で公開中 ›</a>
@@ -27,11 +27,7 @@
                 <div class="features">
                     <div class="card feature">
                         <h3>鑑査</h3>
-                        <p>処方の数量を入れて、トレーに広げた錠剤を撮影するだけ。数量・薬袋の数量（写っていれば）・混入・割れをまとめて確かめ、刻印は目で確認してチェックします。結果は写真付きで残り、CSV で書き出せます。</p>
-                    </div>
-                    <div class="card feature">
-                        <h3>1錠ずつ見比べて丸を付ける</h3>
-                        <p>写った錠剤を1錠ずつ、トレーのほかの錠剤と見比べます。色・大きさ・形が違う錠剤（別の薬の混入）や、割れ・欠けていそうな錠剤にオレンジの丸を付け、理由も表示します。</p>
+                        <p>処方の数量を入れて、トレーに広げた錠剤を撮影するだけ。錠数を数えて、処方の数量・薬袋の数量（写っていれば）と照らし合わせ、刻印は目で確認してチェックします。結果は写真付きで残り、CSV で書き出せます。</p>
                     </div>
                     <div class="card feature">
                         <h3>写真1枚で錠剤を数える</h3>
@@ -52,6 +48,10 @@
                     <div class="card feature">
                         <h3>履歴</h3>
                         <p>鑑査・計数の結果は、印を付けた写真と一緒に端末内に保存され、あとから見返せます。数える処理はすべて端末の中で行います。外部へ送る写真は、数を直したときに自分で選んで提供したものだけです（文字をぼかして送ります）。</p>
+                    </div>
+                    <div class="card feature">
+                        <h3>見た目が違う錠剤の表示（設定でオン）</h3>
+                        <p>設定の「見た目が違う錠剤に丸を付ける」をオンにすると、トレーのほかの錠剤と色・大きさ・形・印字が違う錠剤にオレンジの丸を付けます。目で見て分かる違いに気づくための補助です。バージョン 1.4 から、初期設定ではオフになっています。</p>
                     </div>
                 </div>
             </section>
@@ -127,7 +127,7 @@
 
             <header>
                 <h1>Pill Lens</h1>
-                <p class="tagline">Take one photo of the tray to check the count and circle pills that look different or broken. A dispensing-check app for pharmacists and other healthcare professionals.</p>
+                <p class="tagline">Take one photo of the tray to count the pills and compare the count with the prescription. A dispensing-check app for pharmacists and other healthcare professionals.</p>
                 <p class="lang"><a href="https://play.google.com/store/apps/details?id=com.noa.pilllens" target="_blank" rel="noopener">Get it on Google Play</a></p>
             </header>
 
@@ -136,11 +136,7 @@
                 <div class="features">
                     <div class="card feature">
                         <h3>Dispensing check</h3>
-                        <p>Enter the prescribed quantity and photograph the pills spread on a tray. The app checks the quantity, the quantity on the medicine bag (if it is in the photo), mixed-in pills and broken pills; you confirm the imprint by eye. Results are kept with the photo and can be exported as CSV.</p>
-                    </div>
-                    <div class="card feature">
-                        <h3>Pill-by-pill comparison</h3>
-                        <p>Each pill is compared with the others on the tray. Pills of a different colour, size or shape, and pills that look broken or chipped, get an orange circle with the reason.</p>
+                        <p>Enter the prescribed quantity and photograph the pills spread on a tray. The app counts the pills and compares the count with the prescribed quantity and the quantity on the medicine bag (if it is in the photo); you confirm the imprint by eye. Results are kept with the photo and can be exported as CSV.</p>
                     </div>
                     <div class="card feature">
                         <h3>Count from one photo or live</h3>
@@ -153,6 +149,10 @@
                     <div class="card feature">
                         <h3>On-device and private</h3>
                         <p>Counting, comparison and reading the medicine bag all run on your device. Your history stays on your device. The only photos uploaded are ones you choose to give after correcting a count, with text blurred.</p>
+                    </div>
+                    <div class="card feature">
+                        <h3>Circles for pills that look different (optional)</h3>
+                        <p>Turn on “Circle pills that look different” in Settings to circle in orange the pills that differ from the rest of the tray in colour, size, shape or marking. It helps you notice differences you can also see by eye. Off by default since version 1.4.</p>
                     </div>
                 </div>
             </section>
